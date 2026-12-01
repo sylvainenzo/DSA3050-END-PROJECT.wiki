@@ -16,8 +16,6 @@
 * **[Power Query Transformation Log](Power-Query-Transformation-Log)** — Step-by-step cleaning audit (`T01`–`T16`) & QA checks
 * **[DAX Measure Catalogue & Validation](DAX-Measure-Catalogue-and-Validation)** — All 38 DAX formulas, definitions, and Step 3b check-query verification
 * **[Dashboard Guide & Interactions](Dashboard-Guide-and-Interactions)** — Walkthrough of the 4 main pages, drill-through, tooltip, and reset bookmarks
-* **[Findings, Recommendations & Defence Prep](Findings-Recommendations-and-Defence-Prep)** — Evidence-backed insights, SLA scenario impact, limitations, and oral defence notes
-* **[Governance, AI Disclosure & Contributions](Governance-AI-Disclosure-and-Contributions)** — Licensing, AI-use statement, and team contribution matrix
 
 ---
 
